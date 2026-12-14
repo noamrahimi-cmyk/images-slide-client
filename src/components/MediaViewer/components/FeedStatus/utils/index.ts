@@ -1,0 +1,1 @@
+export { getFeedStatusKind } from './getFeedStatusKind';
